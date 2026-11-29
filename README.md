@@ -5011,4 +5011,5 @@ All simple things to do, but knowing these will advance my capabilities in R
 * OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a single city  
 * OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a second city  
 * OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a third city  
+* OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a fourth city  
 
