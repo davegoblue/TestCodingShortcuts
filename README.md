@@ -5015,4 +5015,5 @@ All simple things to do, but knowing these will advance my capabilities in R
 
 ### Expansions week of 30-NOV-2026  
 * OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a fifth city  
+* OpenMeteoEDA_202306_v006 explores linear model for maximum precipitation bucket change for a sixth city  
 
