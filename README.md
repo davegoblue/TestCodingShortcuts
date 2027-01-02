@@ -5054,4 +5054,5 @@ All simple things to do, but knowing these will advance my capabilities in R
 * OpenMeteoEDA_202306_v006 plots average dewpoint change by hour and month for a fifth city  
 * OpenMeteoEDA_202306_v006 plots average dewpoint change by hour and month for a sixth city  
 * OpenMeteoEDA_202306_v006 plots average dewpoint change by hour and month for a seventh city  
+* OpenMeteoEDA_202306_v006 plots dewpoint change (mean +/- 1 SD) by hour of day and month for a single city  
 
